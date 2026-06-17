@@ -2,7 +2,7 @@
 public class Evaluacion2
 
 {
-    static void Main()
+    static void main ()
     {
         List<string> productos = new List<string>
         {
